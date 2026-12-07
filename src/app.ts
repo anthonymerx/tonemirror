@@ -475,7 +475,7 @@ export function mountApp(root: HTMLElement): void {
   // ---------------------------------------------------------------- footer
   const footer = el("footer", { class: "tm-footer" }, [
     el("span", {}, ["Runs entirely in your browser. No audio ever leaves this device."]),
-    el("a", { href: "https://github.com/antonsoo/tonemirror", target: "_blank", rel: "noreferrer" }, ["Source on GitHub"]),
+    el("a", { href: "https://github.com/anthonymerx/tonemirror", target: "_blank", rel: "noreferrer" }, ["Source on GitHub"]),
     el("a", { href: `${import.meta.env.BASE_URL}audio-licenses.txt`, target: "_blank", rel: "noreferrer" }, ["Audio licenses"]),
   ]);
 

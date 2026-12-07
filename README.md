@@ -4,7 +4,7 @@
 reference, and practice tones and pitch accent - entirely in the browser.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/live%20demo-antonsoo.github.io%2Ftonemirror-c07d1f)](https://antonsoo.github.io/tonemirror/)
+[![Live demo](https://img.shields.io/badge/live%20demo-anthonymerx.github.io%2Ftonemirror-c07d1f)](https://anthonymerx.github.io/tonemirror/)
 
 Learners of tonal languages (Mandarin, Cantonese, Vietnamese, Thai) and
 pitch-accent languages (Japanese, Ancient Greek) run into the same wall:
@@ -70,7 +70,7 @@ Opening or reloading the page itself still requires a connection or browser cach
 ## Quickstart
 
 ```sh
-git clone https://github.com/antonsoo/tonemirror.git && cd tonemirror
+git clone https://github.com/anthonymerx/tonemirror.git && cd tonemirror
 npm ci
 npm run dev
 ```
@@ -497,4 +497,4 @@ Issues and PRs welcome. Run the full check (`lint`, `typecheck`, `test`,
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>
