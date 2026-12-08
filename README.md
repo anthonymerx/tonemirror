@@ -493,7 +493,7 @@ Issues and PRs welcome. Run the full check (`lint`, `typecheck`, `test`,
 
 ## License
 
-[MIT](LICENSE) (c) 2026 Anthony Mercer
+[MIT](LICENSE) (c) 2026-2027 Anthony Mercer
 
 ---
 
