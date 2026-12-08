@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 
 HERE = Path(__file__).resolve().parent
-UA = "tonemirror-study/0.1 (research; anton@praviel.com)"
+UA = "tonemirror-study/0.1 (research; anthony@praviel.com)"
 
 
 def relative_path(value):
