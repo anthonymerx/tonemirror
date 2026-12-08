@@ -80,7 +80,7 @@ stopped-server cases passed again on that clean build
 ([capture](clean-offline.json)).
 
 The production build was pushed to `gh-pages` as `95b8bdc`. All 28 deployed files
-were fetched from the [live site](https://antonsoo.github.io/tonemirror/) and
+were fetched from the [live site](https://anthonymerx.github.io/tonemirror/) and
 matched the clean build byte for byte ([SHA-256 receipt](served-files.json)).
 The same 51 browser workflows passed against the public URL, with the same
 three skips ([case results](browser-workflows.json)). Desktop and 320 px phone

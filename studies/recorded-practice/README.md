@@ -124,7 +124,7 @@ inspected.
 
 ## Publication
 
-The source and [live demo](https://antonsoo.github.io/tonemirror/) include this
+The source and [live demo](https://anthonymerx.github.io/tonemirror/) include this
 addition. Pages commit `3174c9c` deploys the clean build above. The
 [public source check](results/public-source.json) verifies 16 pinned source,
 recording and evidence files at `1e06b63`, with a clean checkout matching

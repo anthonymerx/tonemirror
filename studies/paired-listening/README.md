@@ -123,7 +123,7 @@ the listening control. Both were visually inspected, and the clean versions
 are retained. An initial writeup claimed all five were identical before the
 comparison completed; this receipt corrects that claim.
 
-The new listening control is deployed at the [canonical demo](https://antonsoo.github.io/tonemirror/).
+The new listening control is deployed at the [canonical demo](https://anthonymerx.github.io/tonemirror/).
 `gh-pages` was fast-forwarded to `d3a3144` from the clean `9d61ca5` build.
 The [canonical HTTP receipt](results/hosted-bytes.json) matches all 30 build
 files, root before/after, and explicit `index.html`. The completed
